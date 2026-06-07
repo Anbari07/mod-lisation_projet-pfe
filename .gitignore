@@ -1,0 +1,17 @@
+# Environnement Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système et de l'agent
+.gemini/
+.vscode/
+.DS_Store
+
+# (Optionnel) Si on ne veut pas pousser les données brutes trop lourdes
+# data/raw/
